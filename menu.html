@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Menu - Sweet Treats</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">🍰 Sweet Treats</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#cartModal">
+            Cart (<span id="cart-count">0</span>)
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Menu Section -->
+<div class="container mt-5">
+<h2 class="text-center section-title">Our Menu</h2>
+<div class="row g-4">
+
+<!-- 25 ITEMS START -->
+
+<!-- 1 -->
+<div class="col-md-3">
+<div class="card shadow text-center p-3">
+<h5>Chocolate Cake</h5>
+<p class="text-muted">Rich creamy cake</p>
+<h6 class="text-primary">₹500</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Chocolate Cake',500)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="col-md-3">
+<div class="card shadow text-center p-3">
+<h5>Vanilla Cake</h5>
+<p class="text-muted">Soft vanilla flavor</p>
+<h6 class="text-primary">₹450</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Vanilla Cake',450)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="col-md-3">
+<div class="card shadow text-center p-3">
+<h5>Black Forest</h5>
+<p class="text-muted">Classic chocolate delight</p>
+<h6 class="text-primary">₹600</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Black Forest',600)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="col-md-3">
+<div class="card shadow text-center p-3">
+<h5>Red Velvet</h5>
+<p class="text-muted">Cream cheese frosting</p>
+<h6 class="text-primary">₹650</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Red Velvet',650)">Add to Cart</button>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Strawberry Cake</h5><p class="text-muted">Fresh strawberry flavor</p>
+<h6 class="text-primary">₹550</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Strawberry Cake',550)">Add</button>
+</div></div>
+
+<!-- 6 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Butterscotch Cake</h5><p class="text-muted">Crunchy caramel taste</p>
+<h6 class="text-primary">₹520</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Butterscotch Cake',520)">Add</button>
+</div></div>
+
+<!-- 7 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Pineapple Cake</h5><p class="text-muted">Sweet pineapple delight</p>
+<h6 class="text-primary">₹480</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Pineapple Cake',480)">Add</button>
+</div></div>
+
+<!-- 8 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Fruit Cake</h5><p class="text-muted">Loaded with dry fruits</p>
+<h6 class="text-primary">₹700</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Fruit Cake',700)">Add</button>
+</div></div>
+
+<!-- 9 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Croissant</h5><p class="text-muted">Fresh buttery</p>
+<h6 class="text-primary">₹80</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Croissant',80)">Add</button>
+</div></div>
+
+<!-- 10 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Brown Bread</h5><p class="text-muted">Healthy whole wheat</p>
+<h6 class="text-primary">₹60</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Brown Bread',60)">Add</button>
+</div></div>
+
+<!-- 11 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>White Bread</h5><p class="text-muted">Soft & fresh</p>
+<h6 class="text-primary">₹50</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('White Bread',50)">Add</button>
+</div></div>
+
+<!-- 12 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Garlic Bread</h5><p class="text-muted">Toasted garlic flavor</p>
+<h6 class="text-primary">₹120</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Garlic Bread',120)">Add</button>
+</div></div>
+
+<!-- 13 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Blueberry Muffin</h5><p class="text-muted">Soft & sweet</p>
+<h6 class="text-primary">₹90</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Blueberry Muffin',90)">Add</button>
+</div></div>
+
+<!-- 14 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Chocolate Muffin</h5><p class="text-muted">Choco filled</p>
+<h6 class="text-primary">₹100</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Chocolate Muffin',100)">Add</button>
+</div></div>
+
+<!-- 15 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Donut</h5><p class="text-muted">Sugar glazed</p>
+<h6 class="text-primary">₹70</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Donut',70)">Add</button>
+</div></div>
+
+<!-- 16 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Chocolate Donut</h5><p class="text-muted">Chocolate glaze</p>
+<h6 class="text-primary">₹85</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Chocolate Donut',85)">Add</button>
+</div></div>
+
+<!-- 17 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Cookies</h5><p class="text-muted">Crunchy delight</p>
+<h6 class="text-primary">₹150</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Cookies',150)">Add</button>
+</div></div>
+
+<!-- 18 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Chocolate Cookies</h5><p class="text-muted">Choco chips</p>
+<h6 class="text-primary">₹180</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Chocolate Cookies',180)">Add</button>
+</div></div>
+
+<!-- 19 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Cupcake</h5><p class="text-muted">Mini sweet cake</p>
+<h6 class="text-primary">₹60</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Cupcake',60)">Add</button>
+</div></div>
+
+<!-- 20 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Macarons</h5><p class="text-muted">Colorful French delight</p>
+<h6 class="text-primary">₹250</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Macarons',250)">Add</button>
+</div></div>
+
+<!-- 21 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Cheesecake</h5><p class="text-muted">Creamy cheese flavor</p>
+<h6 class="text-primary">₹700</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Cheesecake',700)">Add</button>
+</div></div>
+
+<!-- 22 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Tiramisu</h5><p class="text-muted">Coffee layered dessert</p>
+<h6 class="text-primary">₹750</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Tiramisu',750)">Add</button>
+</div></div>
+
+<!-- 23 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Swiss Roll</h5><p class="text-muted">Soft cream roll</p>
+<h6 class="text-primary">₹200</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Swiss Roll',200)">Add</button>
+</div></div>
+
+<!-- 24 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Apple Pie</h5><p class="text-muted">Cinnamon apple filling</p>
+<h6 class="text-primary">₹300</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Apple Pie',300)">Add</button>
+</div></div>
+
+<!-- 25 -->
+<div class="col-md-3"><div class="card shadow text-center p-3">
+<h5>Banana Bread</h5><p class="text-muted">Moist banana loaf</p>
+<h6 class="text-primary">₹220</h6>
+<button class="btn btn-dark w-100" onclick="addToCart('Banana Bread',220)">Add</button>
+</div></div>
+
+<!-- 25 ITEMS END -->
+
+</div>
+</div>
+
+<script src="cart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
